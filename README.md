@@ -1,6 +1,8 @@
-# Vizard.ai
+<h1 align="center">Vizard.ai</h1>
 
-An abstracted Data Visualization platform.
+<p align="center">Drop in a CSV, describe what you want to see, and get a D3 chart.</p>
+
+<img src=".github/images/home.jpg" width="100%" alt="Vizard.ai">
 
 ## Quick start
 
