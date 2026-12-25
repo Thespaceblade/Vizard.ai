@@ -1,4 +1,8 @@
-<h1 align="center">Vizard.ai</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+  <source type="image/avif" srcset=".github/images/cover.avif">
+  <img src=".github/images/cover.webp" width="100%" alt="Vizard.ai: drop in a CSV, say what you want to see, get a chart">
+</picture>
 
 <p align="center">Drop in a CSV, describe what you want to see, and get a D3 chart.</p>
 
